@@ -89,7 +89,7 @@ The voltage dips briefly at 10 s and returns to 1 pu, showing that the closed lo
 ## How to Run
 
 1. Open [MATLAB Online](https://matlab.mathworks.com) or desktop MATLAB with Simulink.
-2. Open `AVR_fixed.slx` for the step response, or `AVR_disturbance.slx` for the disturbance test.
+2. Open `AVR.slx` for the step response, or `AVR_disturbance.slx` for the disturbance test.
 3. Click **Run** and open the Scope.
 
 To reproduce the comparison table (needs Control System Toolbox):
@@ -105,10 +105,16 @@ after  = stepinfo(feedback(pid(0.49,0.34,0.15,0.01)*G, H))
 ## Repository Structure
 
 ```
-├── AVR.slx               # Original model
-├── AVR_fixed.slx         # Corrected and tuned model
-├── AVR_disturbance.slx   # Disturbance test
-├── Images/               # Block diagrams and scope results
+PID-AVR-Control/
+├── Images/
+│   ├── AVR.png
+│   ├── AVR_disturbance.png
+│   ├── disturbance.png
+│   ├── peak_1.05.png
+│   └── peak_1.29.png
+├── Simulink model/
+│   ├── AVR.slx                # Tuned AVR model
+│   └── AVR_disturbance.slx    # Disturbance test
 └── README.md
 ```
 
